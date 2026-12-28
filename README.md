@@ -66,6 +66,10 @@ Re-baseline promises using actual delivery times. Standard Class trade-off:
 Recommended: First Class 1 to 2 days (OTIF 0% to 100%), Standard and Second
 Class to 5 days (about 80%), Same Day 0 to 1 day.
 
+`rca_analysis.py` also runs a 90th-percentile what-if, which gives 6 days for Standard
+Class. The 5-day recommendation is a judgement call: a shorter promise in exchange for
+about one late order in five. It should be trialled with customers.
+
 This fixes the honesty of the promise, not the speed. Second Class then shows
 no advantage over Standard Class, so the business must either reprice it or
 investigate its fulfilment process.

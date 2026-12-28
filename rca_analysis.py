@@ -1,7 +1,7 @@
 """
-Network-wide OTIF is critically low: every region falls between 43.7% and 51.2%,
-and every product category has a delay rate above 59%. The problem is not
-isolated to one region or category, which points to a systemic cause.
+Network-wide on-time performance is low: regions fall between 42.0% and 51.2%, and every
+product category has a delay rate of at least 49.8%. The problem is not isolated to one
+region or category, which points to a systemic cause.
 Goal: identify the root cause.
 """
 
