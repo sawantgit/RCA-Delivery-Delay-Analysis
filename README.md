@@ -1,7 +1,8 @@
 # RCA: Why Are Deliveries Late?
 
 Root cause analysis of network-wide late deliveries, using DMAIC, 5 Whys and a
-fishbone diagram on the DataCo Smart Supply Chain dataset (180,519 orders).
+fishbone diagram on the DataCo Smart Supply Chain dataset (180,519 order lines from
+65,752 orders). Shares and rates below are per order line.
 
 Follows on from [Delivery-KPI-Dashboard](https://github.com/sawantgit/Delivery-KPI-Dashboard),
 which showed that delivery performance was poor in every region and category.
@@ -11,7 +12,7 @@ This project asks why.
 
 Delivery promises are fixed per shipping tier and don't match what the network
 actually delivers. First Class is promised in 1 day, every one of its 27,814
-orders takes 2 days, so its OTIF is 0%.
+order lines takes 2 days, so its OTIF is 0%.
 
 ## Define
 
@@ -32,9 +33,10 @@ every region and category, which points to a systemic cause rather than a local 
 - Regional numbers looked uniform because every region has a similar mix of tiers.
 
 **Data-quality note:** the original OTIF formula (`1 - Late_delivery_risk`) counted
-canceled orders (about 4-5% of orders) as on-time. Excluding them lowers the
-network figure and shows First Class had no on-time orders at all. Status
-labels also don't always agree with the delivery-days columns.
+canceled orders (4.3% of order lines) as on-time. Excluding them lowers the
+network figure and shows First Class had no on-time orders at all. For
+all other orders the status label agrees with the delivery-days columns. Of the
+canceled lines, 57% ran past the promised days but none were flagged late.
 
 ## Analyze
 

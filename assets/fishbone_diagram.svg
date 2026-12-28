@@ -2,7 +2,7 @@
   <rect width="1640" height="830" fill="#FFFFFF"/>
 
   <text x="820" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1F2937">Fishbone Diagram: Why Are Deliveries Late?</text>
-  <text x="820" y="62" text-anchor="middle" font-size="14" fill="#6B7280">DataCo Smart Supply Chain dataset, 180,519 orders. Green = proven by the data. Grey = hypothesis needing on-the-ground validation.</text>
+  <text x="820" y="62" text-anchor="middle" font-size="14" fill="#6B7280">DataCo Smart Supply Chain dataset, 180,519 order lines. Green = proven by the data. Grey = hypothesis needing on-the-ground validation.</text>
 
   <!-- Spine -->
   <line x1="60" y1="420" x2="1360" y2="420" stroke="#374151" stroke-width="5"/>
@@ -32,7 +32,7 @@
   <circle cx="514" cy="146" r="6" fill="#2E8B57"/>
   <text x="530" y="151" font-size="13.5" fill="#1F2937">OTIF formula counted canceled orders as on-time</text>
   <circle cx="514" cy="176" r="6" fill="#2E8B57"/>
-  <text x="530" y="181" font-size="13.5" fill="#1F2937">Status labels don't always match actual days</text>
+  <text x="530" y="181" font-size="13.5" fill="#1F2937">57% of canceled lines overran, none flagged late</text>
 
   <!-- ========== MACHINE (top) ========== -->
   <rect x="950" y="82" width="400" height="38" fill="#5B92B0"/>
