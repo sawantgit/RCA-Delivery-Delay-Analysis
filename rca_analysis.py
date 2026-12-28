@@ -13,9 +13,9 @@ mode_counts = df["Shipping Mode"].value_counts()
 mode_share = df["Shipping Mode"].value_counts(normalize=True) * 100
 mode_otif = df.groupby("Shipping Mode")["Late_delivery_risk"].apply(lambda x: (1 - x).mean() * 100)
 
-print("Orders per shipping mode:")
+print("Order lines per shipping mode:")
 print(mode_counts)
-print("\nShare of orders per shipping mode (%):")
+print("\nShare of order lines per shipping mode (%):")
 print(mode_share)
 print("\nOTIF % by shipping mode:")
 print(mode_otif)
@@ -37,7 +37,7 @@ print("\nDistinct scheduled-day values per mode:")
 print(promise_check)
 
 distribution = pd.crosstab(df["Shipping Mode"], df["Days for shipping (real)"])
-print("\nOrders by actual delivery days:")
+print("\nOrder lines by actual delivery days:")
 print(distribution)
 
 
@@ -60,7 +60,7 @@ print("\nNetwork OTIF % (canceled orders excluded):", round(network_otif, 1))
 
 """
 5 WHYS
-Problem: 57% of delivered orders arrive late (network OTIF 42.7%, canceled
+Problem: 57% of delivered order lines are late (network OTIF 42.7%, canceled
          orders excluded).
 
 Why 1: Why are so many orders late?
@@ -69,7 +69,7 @@ Why 1: Why are so many orders late?
 
 Why 2: Why do the premium tiers fail?
        Their actual delivery time exceeds the promised time.
-       First Class: promised 1 day, actual 2 days (all 27,814 orders).
+       First Class: promised 1 day, actual 2 days (all 27,814 lines).
        Second Class: promised 2 days, actual about 4 days.         [DATA-PROVEN]
 
 Why 3: Why is the actual time longer than the promise?
@@ -151,7 +151,7 @@ CONTROL
 Primary KPI: OTIF per shipping tier, canceled orders excluded, tracked weekly.
 Supporting KPI: gap between actual delivery days (90th percentile) and the
 promised days, per tier. Track the cancellation rate separately (currently
-about 4-5%), because it was hidden inside the old OTIF formula.
+4.3%), because it was hidden inside the old OTIF formula.
 
 Thresholds (illustrative, to be agreed with the business):
 - Green: OTIF at or above 85% for the tier

@@ -21,7 +21,7 @@ every region and category, which points to a systemic cause rather than a local 
 
 ## Measure
 
-| Shipping mode | Share of orders | Promised (days) | Actual (days) | OTIF % |
+| Shipping mode | Share of order lines | Promised (days) | Actual (days) | OTIF % |
 |---|---|---|---|---|
 | Standard Class | 59.7% | 4 | 4.0 (spread 2-6) | 60.2 |
 | Second Class | 19.5% | 2 | 4.0 (spread 2-6) | 20.2 |
@@ -96,6 +96,9 @@ the what-if was tested on the same data used to set the promises. The method
 1. Download the [dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis) and place `DataCoSupplyChainDataset.csv` in a `data/` folder.
 2. `pip install pandas`
 3. `python rca_analysis.py`
+
+To run the tests, which use small made-up data and don't need the download:
+`pip install pytest`, then `python -m pytest`.
 
 ## Tech
 
